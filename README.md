@@ -11,6 +11,8 @@ This repository is a Home Assistant app repository. To install:
 
 or add `https://github.com/krogo/thermostat_api_server_docker` under **Settings → Apps → Install app → ⋮ → Repositories**, then install **Observer Thermostat API Server**. Setup and options are on the app's Documentation tab ([DOCS.md](thermostat_api_server/DOCS.md)). MQTT is picked up from the Mosquitto broker app automatically.
 
+For a dashboard card with an Emergency Heat mode button, see [Observer Thermostat Card](https://github.com/krogo/observer-thermostat-card) (installable through HACS).
+
 ## Usage (standalone Docker)
 
 

@@ -31,7 +31,7 @@ Only run one copy of the server per thermostat. Two servers publishing the same 
 
 - **Emergency heat** appears as the *Emergency Heat* preset on the climate entity (HVAC mode shows *heat*).
 - **Device settings are learned, not overwritten.** Backlight, volume, sound type, time format, DST, screen lockout and humidify/dehumidify setpoints are read from the thermostat, saved in the app's data folder, and sent back unchanged. Each one (except the lockout code) is a configuration entity you can change from HA. Until the thermostat reports them once, upstream's defaults are used.
-- **Observer Thermostat Card** — an optional Lovelace card with Off / Heat / E-Heat / Cool buttons. See `ha_card/` in the [repository](https://github.com/krogo/thermostat_api_server_docker/tree/master/ha_card).
+- **Observer Thermostat Card** — an optional dashboard card with Off / Heat / E-Heat / Cool buttons, installable through HACS. See [krogo/observer-thermostat-card](https://github.com/krogo/observer-thermostat-card).
 
 ## Troubleshooting
 

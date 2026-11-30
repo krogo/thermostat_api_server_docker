@@ -12,6 +12,7 @@ Installable from the Home Assistant app store: add this repository under **Setti
 - **Settings moved to the Configuration tab.** The app no longer uses `ENV` lines in its Dockerfile. Thermostat name, serial, server address, log level, emergency heat string and check-in intervals are app options.
 - **MQTT is found automatically** from the Mosquitto broker app. MQTT host/port/username/password are optional, for external brokers only.
 - The app image is built from `python:3.13-alpine` with paho-mqtt 2.x instead of upstream's `:latest` image. It now also builds on `aarch64` (Raspberry Pi, Green, Yellow).
+- The Observer Thermostat Card moved to its own repository, [krogo/observer-thermostat-card](https://github.com/krogo/observer-thermostat-card), so it can be installed through HACS. `ha_card/` is gone from this repo.
 - `thermostat_api_server.py` moved into the app folder. The standalone Docker image (root `Dockerfile`) builds from there.
 
 ### Migrating from the 1.0.x local app
